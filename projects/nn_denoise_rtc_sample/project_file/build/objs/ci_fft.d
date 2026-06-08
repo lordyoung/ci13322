@@ -1,0 +1,86 @@
+build/objs/ci_fft.o: ../../../components/fft/ci_fft.c \
+ ../../../system/ci_system.h ../src/user_config.h \
+ ../../../system/ci13lc_system.h \
+ ../../../driver/ci13lc_chip_driver/inc/ci13322.h \
+ ../../../driver/ci13lc_chip_driver/inc/ci1332x.h \
+ ../../../driver/ci13lc_chip_driver/inc/ci13lc.h \
+ ../../../components/freertos/include/FreeRTOS.h \
+ ../../../system/FreeRTOSConfig.h \
+ ../../../components/freertos/include/projdefs.h \
+ ../../../components/freertos/include/portable.h \
+ ../../../components/freertos/include/deprecated_definitions.h \
+ ../../../components/freertos/portable/GCC/N307/portmacro.h \
+ ../../../driver/ci13lc_chip_driver/inc/ci_core_eclic.h \
+ ../../../driver/ci13lc_chip_driver/inc/ci13lc_core_eclic.h \
+ ../../../components/assist/ci_debug_config.h \
+ ../../../components/freertos/include/mpu_wrappers.h \
+ ../../../components/freertos/include/task.h \
+ ../../../components/freertos/include/list.h \
+ ../../../components/freertos/include/semphr.h \
+ ../../../components/freertos/include/queue.h \
+ ../../../components/freertos/include/task.h ../../../system/romlib_api.h \
+ ../../../components/freertos/include/event_groups.h \
+ ../../../components/freertos/include/timers.h \
+ ../../../components/freertos/include/queue.h \
+ ../../../components/freertos/include/stream_buffer.h \
+ ../../../driver/boards/../../system/port_api.h \
+ ../../../components/fft/fft.h \
+ ../../../driver/boards/../../utils/dichotomy_find.h
+
+../../../system/ci_system.h:
+
+../src/user_config.h:
+
+../../../system/ci13lc_system.h:
+
+../../../driver/ci13lc_chip_driver/inc/ci13322.h:
+
+../../../driver/ci13lc_chip_driver/inc/ci1332x.h:
+
+../../../driver/ci13lc_chip_driver/inc/ci13lc.h:
+
+../../../components/freertos/include/FreeRTOS.h:
+
+../../../system/FreeRTOSConfig.h:
+
+../../../components/freertos/include/projdefs.h:
+
+../../../components/freertos/include/portable.h:
+
+../../../components/freertos/include/deprecated_definitions.h:
+
+../../../components/freertos/portable/GCC/N307/portmacro.h:
+
+../../../driver/ci13lc_chip_driver/inc/ci_core_eclic.h:
+
+../../../driver/ci13lc_chip_driver/inc/ci13lc_core_eclic.h:
+
+../../../components/assist/ci_debug_config.h:
+
+../../../components/freertos/include/mpu_wrappers.h:
+
+../../../components/freertos/include/task.h:
+
+../../../components/freertos/include/list.h:
+
+../../../components/freertos/include/semphr.h:
+
+../../../components/freertos/include/queue.h:
+
+../../../components/freertos/include/task.h:
+
+../../../system/romlib_api.h:
+
+../../../components/freertos/include/event_groups.h:
+
+../../../components/freertos/include/timers.h:
+
+../../../components/freertos/include/queue.h:
+
+../../../components/freertos/include/stream_buffer.h:
+
+../../../driver/boards/../../system/port_api.h:
+
+../../../components/fft/fft.h:
+
+../../../driver/boards/../../utils/dichotomy_find.h:
